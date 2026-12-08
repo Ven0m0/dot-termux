@@ -1,6 +1,6 @@
 termcolor==3.4.0
 pydantic==2.14.4
-google-genai>=3.0.0
+google-genai>=3.7.0
 playwright==1.65.3
 browserbase==1.29.0
 rich
