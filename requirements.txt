@@ -1,7 +1,7 @@
 termcolor==3.4.0
 pydantic==2.14.4
 google-genai>=3.0.0
-playwright==1.66.0
+playwright==1.66.1
 browserbase==1.30.0
 rich
 pytest
